@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>double diamond</title>
+    <style>
+        table {
+            height: 100vh;
+            width: 100vw;
+            border-collapse: collapse;
+            table-layout: fixed;}
+        h1 {
+            text-align: center;
+        }
+        a:link, a:visited {
+            background-color: #3A5673;
+            color: white;
+            padding: 14px 25px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            border: solid; border-radius: 5px; border-color: black;
+            transition: transform 0.6s ease;
+            margin-right: 23px;
+        }
+        a:hover, a:active {
+            background-color: #8ea4da;
+            color: black;
+            transform: scale(0.90);
+        }
+        .box {
+            background-color: #E2EBF4;
+            color: black;
+            border: 6px #3A5673;
+            margin: 20px;
+            padding: 20px;
+        }
+        nav {
+            background-color: #E2EBF4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 20px;
+            position: relative;
+        }
+        .navlinks {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+        }
+        .navlinks a {
+            color: white;
+            text-decoration: none;
+            font-size: 35px;
+            display:inline-block;
+            transition: transform 0.6s ease;
+            margin-right: 23px;
+        }
+        .navlinks a:hover {
+            color: black;
+            transform: scale(0.85);
+        }
+        footer {
+            background-color: #3A5673;
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+        header {
+            background-color: #3A5673;
+            border: solid;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .dropbtn {
+            background-color: #3A5673;
+            color: white;
+            font-size: 16px;
+            padding: 16px;
+            margin: 4px 2px;
+            transition: 0.5s;
+            border: solid;
+            border-color: black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .dropdown {
+            position: absolute;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #3A5673;
+            font-size: 24px;
+        }
+
+        .dropdown-content a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 16px 32px;
+            text-align: center;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #8ea4da;
+            color: black;
+            font-size: 24px;
+            display: block;
+            border: solid;
+            border-color: black;
+        }
+        .dropdown-content a.active {
+            background-color: #E2EBF4;
+            color: black;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+            border: solid;
+            border-color: black;
+        }
+
+        .dropdown:hover .dropbtn {
+            background-color: #8ea4da;
+            color: black;
+
+        }
+        h1 {
+            background-color: #E2EBF4;
+            color: #3A5673;
+            border: groove;
+            border-color: #3A5673;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div>
+        <h1>
+            <i>Double Diamond</i>
+        </h1>
+    </div>
+
+    <nav>
+        <ul class="navlinks">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="DoubleDiamond-mereinfo.html">Mere info</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+<div class="dropdown">
+    <button class="dropbtn">Læs mere om de enkelte fire faser i Double Diamond</button>
+    <div class="dropdown-content">
+        <a href="Discover.html">Discover</a>
+        <a href="Define.html">Define</a>
+        <a class="active" href="Develop.html">Develop</a>
+        <a href="Deliver.html">Deliver</a>
+    </div>
+</div>
+<table>
+    <th></th>
+    <tr>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th></th>
+        <th><h1>
+            Develop
+        </h1>
+            <br>
+            <br>
+            <img src="developimg.PNG" alt="Develop fase">
+            <br>
+            <br>
+            <h2>
+                <p style="color: #3A5673">I denne del af Double Diamond metoden, ser man ofte sin idé blive til virklighed.</p>
+            </h2>
+            <br>
+            Her fokusere man på at:
+            <br>
+            <br>
+            - Udforkse design ideer.
+            <br>
+            - Brugerveligt (infortions arkitektur).
+            <br>
+            - Wireframing.
+            <br>
+            - Afprøvning af sit produkt.
+            <br>
+            - Få feedback og designanmeldelser.
+            <br>
+            <br>
+            Her skal man primært fokusere på at skabe sit produkt, så det bliver gjort til live, efterfølgende kan man altid justere det så det passer brugerens behov bedre.
+            <br>
+            <br>
+            I denne fase handler det egentligt om at skabe prototyper og wireframes, især hvis du skal f.eks. lave en hjemmeside.
+            <br>
+            <br>
+            Dette er itintielt for fortsættelsen af dit arbejds-flow, fordi det giver dig mugligheden for at få dit produkt ud i verdenen og ud til folk,
+            så man kan begynde at teste.
+            <br>
+            <br>
+            I Double Diamond metoden kan man arbejde på to forskellige måder. Man kan arbejde rigidt og følge modelle fuldt ud, uden at springe i den,
+            eller man kan arbejde med på en flydende process.
+            <br>
+            Hvis man arbejder ud fra en mere flydende process,
+            kan man selvfølgelig springe frem og tilbage i metoden, men ikke springe over de fire faser, det er sat op på denne måde for en god grund.
+            <br>
+            <br>
+            Selve modellen er lavet til at have en process der ligeso den man bruger ude i industrien,
+            hvilket betyder at det er samme arbejdsmetode man bruger begynder at arbejde med reelle produkter til kunder og brugere.
+            <br>
+            <br>
+            <div class="box">
+                <h3>
+                    <p style="color: #3A5673">Metoder man ofte bruger i denne fase: </p>
+                </h3>
+            </div>
+            - Brainstorming
+            <br>
+            - Prototyper
+            <br>
+            - Mockups
+            <br>
+            - prototyper
+            <br>
+            - Service blueprint, brugerrejser & servicedesign
+            <br>
+            <br>
+            <br>
+            <br>
+            <a href="Deliver.html" target="_self">Næste (Deliver)</a>
+            <br>
+            <br>
+            <br></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+</table>
+
+<footer>
+    <h1>
+        <i>Double Diamond - en guide til hvordan den fungere i praksis.</i>
+    </h1>
+    <ul class="navlinks">
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="contact.html">kontakt</a></li>
+</footer>
+
+</body>
+</html>

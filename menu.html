@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>double diamond</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        table {
+            height: 100vh;
+            width: 100vw;
+            border-collapse: collapse;
+            table-layout: fixed;}
+        h1 {
+            text-align: center;
+        }
+        a:link, a:visited {
+            background-color: #3A5673;
+            color: white;
+            padding: 14px 25px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            border: solid; border-radius: 5px; border-color: black;
+            transition: transform 0.6s ease;
+        }
+        a:hover, a:active {
+            background-color: #8ea4da;
+            color: black;
+            transform: scale(0.90);
+        }
+        .box {
+            background-color: #E2EBF4;
+            color: black;
+            border: 2px #3A5673;
+            margin: 20px;
+            padding: 20px;
+        }
+        .box.p {
+            position: sticky;
+        }
+        nav {
+            background-color: #E2EBF4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 20px;
+            position: relative;
+        }
+        .navlinks {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+        }
+        .navlinks a {
+            color: white;
+            text-decoration: none;
+            font-size: 35px;
+            display:inline-block;
+            transition: transform 0.6s ease;
+            margin-right: 23px;
+        }
+        .navlinks a:hover {
+            color: black;
+        }
+        .navlinks a.active {
+            background-color: #E2EBF4;
+            color: black;
+        }
+        footer {
+            background-color: #3A5673;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            padding: 5px;
+        }
+        header {
+            background-color: #3A5673;
+            border: solid;
+            border-radius: 5px;
+            border-color: black;
+        }
+
+        .dropbtn {
+            background-color: #3A5673;
+            color: white;
+            font-size: 16px;
+            padding: 16px;
+            margin: 4px 2px;
+            transition: 0.5s;
+            border: solid;
+            border-color: black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .dropdown {
+            position: sticky;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #3A5673;
+            font-size: 24px;
+        }
+
+        .dropdown-content a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 16px 32px;
+            text-align: center;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #8ea4da;
+            color: black;
+            font-size: 24px;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+            border: solid;
+            border-color: black;
+        }
+
+        .dropdown:hover .dropbtn {
+            background-color: #8ea4da;
+            color: black;
+            opacity: 1;
+
+        }
+
+        h1 {
+            background-color: #E2EBF4;
+            color: #3A5673;;
+            border: groove;
+            border-color: #3A5673;
+            text-align: center;
+        }
+        .button {
+            background-color: #E2EBF4;
+            border: 5px solid black;
+            color: black;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 18px;
+            transition-duration: 0.4s;
+            padding: 16px 32px;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: #8ea4da;
+            color: black;
+            border: 8px solid black;
+            font-size: 20px;
+        }
+        .button:active{
+            transform: scale(0.100);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<header>
+        <h1>
+            <i>Double Diamond</i>
+        </h1>
+    <nav>
+        <ul class="navlinks">
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="DoubleDiamond-mereinfo.html">Mere info</a></li>
+            <a class="active" href="menu.html">Menu</a>
+            <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="dropdown">
+    <button class="dropbtn">Læs mere om de enkelte fire faser i Double Diamond her:</button>
+    <div class="dropdown-content">
+        <a href="Discover.html">Discover</a>
+        <a href="Define.html">Define</a>
+        <a href="Develop.html">Develop</a>
+        <a href="Deliver.html">Deliver</a>
+    </div>
+</div>
+<table>
+
+    <tr>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th></th>
+        <th>
+            <h1>
+            Menu
+        </h1>
+            <br>
+            <h2>
+                <i>
+                    Der er fire faser i Double diamond:
+                </i>
+            </h2>
+                <h3>
+                    Disse fire faser hedder:
+                </h3>
+            <br>
+            <div class="box.p">
+                <a href="Discover.html" target="_self">Discover</a>
+                <a href="Define.html" target="_self">Define</a>
+                <a href="Develop.html" target="_self">Develop</a>
+                <a href="Deliver.html" target="_self">Deliver</a>
+            </div>
+            <br>
+                <div class="box">
+                    <p>
+                        dicover/opdag, define/definer, develop/udvikle og deliver/levere.
+                        <i>Klik ovenover eller på drop down menuen</i>, hvis du ville have mere information om de enklelte faser.
+                    </p>
+                    <br>
+                    <br>
+                    De her hver deres teknik og metoder de bruger for at få et finaliseret prokjekt, så det bliver bruger venligt samt giver mening for brugeren at navigere i.
+                    <br>
+                    <br>
+                    <i>Det ville stå under hver sektion af Double Diamond metoden.</i>
+                    </h3>
+                    <br>
+                </div>
+            </div>
+            <br>
+            <br>
+            <img src="universitetsDD.PNG" alt="DD-map" usemap="#DDMap">
+
+            <map name="DDMap">
+                <area shape="default" alt="Descover" href="DDMap.html" target="_self">
+            </map>
+            <br>
+            <p><a class="button" href="https://innovation.sites.ku.dk/model/double-diamond/" target="_blank">Klick her! - Københavns universists hjemmeside om Double Diamond.</a></p>
+            <br>
+            <p style="color: #3A5673"> I denne Double Diamond model, kan man se hvordan de fire faser hænger sammen med diamanten, den er taget fra ”Købehavns universitet (innovation.sites).
+                <br>
+                Du kan klikke på den for at få mere information.</p>
+            <br>
+        <th></th>
+    </tr>
+    <tr>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+</table>
+
+<footer>
+    <h1>
+        <i>Double Diamond - en guide til hvordan den fungere i praksis.</i>
+    </h1>
+    <ul class="navlinks">
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="contact.html">kontakt</a></li>
+</footer>
+
+</body>
+</html>

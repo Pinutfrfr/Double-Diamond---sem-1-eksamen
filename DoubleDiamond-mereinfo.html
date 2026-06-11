@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>double diamond</title>
+    <style>
+        table {
+            height: 100vh;
+            width: 100vw;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        a:link, a:visited {
+            background-color: #3A5673;
+            color: white;
+            padding: 14px 25px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            border: 5px solid black;
+            transition: transform 0.6s ease;
+            margin-right: 23px;
+        }
+        a:hover {
+            background-color: #8ea4da;
+            color: black;
+            transform: scale(0.90);
+        }
+        a:active {
+            background-color: #E2EBF4;
+            color: #3A5673;
+            text-align: center;
+            transform: scale(0.90);
+        }
+        .box {
+            background-color: #E2EBF4;
+            color: black;
+            border: 2px #3A5673;
+            margin: 20px;
+            padding: 20px;
+        }
+        nav {
+            background-color: #E2EBF4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 20px;
+            position: relative;
+        }
+        .navlinks {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+        }
+        .navlinks a {
+            color: white;
+            text-decoration: none;
+            font-size: 35px;
+            display:inline-block;
+            transition: transform 0.6s ease;
+            margin-right: 23px;
+        }
+        .navlinks a:hover {
+            color: black;
+            transform: scale(0.85);
+        }
+        .navlinks a.active {
+            background-color: #E2EBF4;
+            color: black;
+        }
+        footer {
+            background-color: #3A5673;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            border: solid; border-radius: 5px; border-color: black;
+        }
+        header {
+            background-color: #3A5673;
+            border: solid;
+            border-radius: 5px;
+            border-color: black;
+        }
+         .dropbtn {
+             background-color: #3A5673;
+            color: white;
+            font-size: 16px;
+            padding: 16px;
+            margin: 4px 2px;
+            transition: 0.5s;
+            border: solid;
+            border-color: black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .dropdown {
+            position: sticky;
+        }
+
+        .dropdown-content {
+            background-color: #E2EBF4;
+            display: none;
+            position: absolute;
+            font-size: 24px;
+        }
+
+        .dropdown-content a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 16px 32px;
+            text-align: center;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #8ea4da;
+            color: black;
+            font-size: 24px;
+            display: block;
+            border: solid;
+            border-color: black;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+            border: solid;
+            border-color: black;
+        }
+
+        .dropdown:hover .dropbtn {
+            background-color: #8ea4da;
+            color: black;
+            opacity: 1;
+        }
+        h1 {
+            background-color: #E2EBF4;
+            color: #3A5673;
+            border: solid;
+            border-color: #3A5673;
+            text-align: center;
+
+        }
+        .button {
+            background-color: #8ea4da;
+            border: 5px solid black;
+            color: black;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 18px;
+            transition-duration: 0.4s;
+            padding: 16px 32px;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: #E2EBF4;
+            color: black;
+            border: 8px solid black;
+            font-size: 20px;
+        }
+        .button:active {
+            transform: scale(0.100);
+            font-weight: bold;
+        }
+        .button:visited {
+            background-color: #8ea4da;
+            color: #3A5673;
+            border: 5px solid black;
+        }
+        .style {
+            background-color: #3A5673;
+            color: white;
+            font-size: 16px;
+            padding: 16px;
+            margin: 4px 2px;
+            float: right;
+            transition: 0.5s;
+            border: solid;
+            border-color: black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .drop2down {
+            position: sticky;
+            float: right;
+        }
+
+        .drop2down-content {
+            background-color: #E2EBF4;
+            display: none;
+            position: absolute;
+            font-size: 24px;
+        }
+
+        .drop2down-content a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 16px 32px;
+            text-align: center;
+        }
+
+        .drop2down-content a:hover {
+            background-color: #8ea4da;
+            color: black;
+            font-size: 24px;
+            display: block;
+            border: solid;
+            border-color: black;
+        }
+
+        .drop2down:hover .drop2down-content {
+            display: block;
+            border: solid;
+            border-color: black;
+        }
+
+        .drop2down:hover .style {
+            background-color: #8ea4da;
+            color: black;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+<header>
+<div>
+    <h1>
+        <i>Double Diamond</i>
+    </h1>
+</div>
+    <nav>
+        <ul class="navlinks">
+            <li><a class="one" href="index.html">Forside</a></li>
+            <li><a class="active" href="DoubleDiamond-mereinfo.html">Mere info</a></li>
+            <li><a class="one" href="menu.html">Menu</a></li>
+            <li><a class="one" href="contact.html">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="dropdown">
+    <button class="dropbtn">Læs mere om de enkelte fire faser i Double Diamond her:</button>
+    <div class="dropdown-content">
+        <a href="Discover.html">Discover /Opdagelse</a>
+        <a href="Define.html">Define /Definering</a>
+        <a href="Develop.html">Develop /Udvikling</a>
+        <a href="Deliver.html">Deliver /Levering</a>
+    </div>
+</div>
+<br>
+<div class="drop2down">
+    <h3><button class="style">Klik for nemt at finde den information du leder efter</button></h3>
+    <div class="drop2down-content">
+        <a href="#Hvad består 2 diamanter af">Hvad består de to diamanter af?</a>
+        <a href="#De enkelte faser">faserne i Double Diamond?</a>
+        <a href="#Hvad beskriver modellen">Hvad beskriver modellen?</a>
+        <a href="#Brug for mere info?">Mere information? - Københavns Universitet</a>
+        <a href="#Hvor stammer metoden fra?">Hvor stammer metoden fra?</a>
+        <a href="#Key principper">key principper i Double Diamond</a>
+        <a href="#fejlet design">fejlet design</a>
+    </div>
+</div>
+<br>
+<table>
+    <th></th>
+    <tr>
+        <th></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th></th>
+        <th>
+            <h1>
+                Mere information om Double Diamond
+            </h1>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+                <div class="box">
+                    <br>
+                    <h2>
+                        <p id="Hvad består 2 diamanter af">Hvad består de to diamanter egentlgt af?</p>
+                    </h2>
+                    <br>
+                    <br>
+                    De to diamanter i Double Diamond modellen, består af nogle faser man skal igennem.
+                    <br>
+                    <br>
+                    Den første diamant består af at undersøge hvad problematikkerne er og hvordan man kunne løse problemet,
+                    derefter lave noget der kaldes “desk reasurch", som hjælper en videre i processen.
+                    <br>
+                    <br>
+                    "Desk reaserch" er det man sidder og laver internt (på sin egen computer) såsom: persona, målgruppe,
+                    brugerens behov og ser på hvad problemet egentligt er, inden man går ud og tester, som først er i sidste fase (Deliver/levere).
+                    Altså hvad er det præcis for nogle mennesker jeg ville ramme? Hvor gør jeg det bedst? Hvilke reklamer virker bedst og hvor?
+                    Hvordan klikker de på/køber de mit produkt? Osv.
+                    <br>
+                    <br>
+                    Den anden diamant er til for at indsnævre problemerne og se hvordan det endelige design skal se ud, så den matcher brugernes behov.
+                    Det er her de konkrete designs kommer ind. Så du kan lave det maksimalt attraktivt for brugeren/kunden at bruge dit produkt,
+                    fordi du har designet dit produkt til præcis den målgruppe. Her bruger du b.la. Wireframes, prototyper
+                    og bruger-tests, for at få det resultat både du og dine kunder kan være stolte af.
+                    <br>
+                    <br>
+                    Der er også sat stor fokus på om dit design kan vidreudvikles, hvilket betyder at det f.eks.
+                    er en hjemmeside der kan komme på andre enheder end bare computer (fordi alt foregår på telefonen nu),
+                    om dit produkt er nemt at navigere i og om brugeren kommer tilbage til dit produkt eller reccomendere dit produkt til andre.
+                    <br>
+                </div>
+            <br>
+            <br>
+            <h3>
+                <p id="De enkelte faser" >Her kan du læse mere om de fire faser i Double Diamond: </p>
+            </h3>
+            <br>
+            <div class="box">
+                <b>
+                    - Discover/Opdag - <a href="Discover.html" target="_self">Opdagelses fasen</a>
+                    <br>
+                    <br>
+                    - Define/Definer - <a href="Define.html" target="_self">Definerings fasen</a>
+                    <br>
+                    <br>
+                    - Develop/Udvikle - <a href="Develop.html" target="_self">Udviklings fasen</a>
+                    <br>
+                    <br>
+                    - Deliver/Levere - <a href="Deliver.html" target="_self">Leverings fasen</a>
+                </b>
+            </div>
+            <br>
+            <br>
+            <br>
+            <br>
+            <div class="box">
+                <h2>
+                    <p style="color:#3A5673;" id="Hvad beskriver modellen">Hvad beskriver modellen så?</p>
+                </h2>
+                <br>
+                Modellen beskriver fire hovedfaser delt på to diamanter. Disse "hovedfaser" handler så om to forskellige ting,
+                <br>
+                nemlig et dit design er et godt design og om dit deisgn er designet rigtgt, til at møde kundens behov,
+                selvfølgelig med en forretningsmæssig potentiale som skal ligge i baghovedet imens du designer.
+                <br>
+                <br>
+                Som det er illustræret i modellen, er den første diamant vigtig at få de rigtge oplysninger eller "data" for at kunne designe noget
+                som opfylder kundens/brugerens behov. Altså skabe "der rigtge design" for kunden.
+                <br>
+                <br>
+                Hvor den anden diamant er til for at lave et design som er "designet rigtgt" til at kunden syntes det er brugervenligt,
+                og selvfølgelig også opfylde sin initielle problemstilling, som man stiller helt i starten af ens process, nemlig i "discover/opdagelses fasen".
+                <br>
+            </div>
+            <br>
+            <br>
+            <br>
+            <br>
+            <img src="faserne.PNG" alt="Designet rigtgt/Rigtigt design">
+            <br>
+            </b>
+            <br>
+            <br>
+            <br>
+            <div class="box">
+                <h2>
+                    <p id="Brug for mere info?">Brug for mere information om Double Diamond og dens metoder?</p>
+                </h2>
+                <h3>
+                    <p style="color: #3A5673">klick på billedet, eller på knappen, lige nedunder, for at hoppe hænd til Københavns Universistets hjemmeside (innovation.sites).</p>
+                    <br>
+                    <p>Her kan man læse mere om de mange forskellige metoder, hver af de fire faser i Double Diamond udnytter.</p>
+                </h3>
+                <br>
+            </div>
+            <img src="universitetsDD.PNG" alt="DD-map" usemap="#DDMap">
+
+            <map name="DDMap">
+                <area shape="default" alt="Descover" href="DDMap.html" target="_self">
+            </map>
+            <br>
+            <p><a href="https://innovation.sites.ku.dk/model/double-diamond/" target="_blank">Klick her! - Københavns universists hjemmeside om Double Diamond.</a></p>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <h2>
+                <p style="color:#3A5673;" id="Hvor stammer metoden fra?">Hvor stammer Double Diamond så fra?</p>
+            </h2>
+            <br>
+            Double Diamond modellen stammer fra "The british Design Council" i omkirng 2005.
+            <br>
+            <br>
+            Det er en grafisk beskrivelse af mange virksomheders designprocess, hvor de bruger nogle metoder under disse faser til at skabe deres produkter, som de sælger videre til kunder.
+            <br>
+            Modellen er baseret på case-studier af forskellige designafdelinger i omkring 11 globale virksomheder.
+            <br>
+            <br>
+                <div class="box">
+                    <h2>
+                        <p style="color: #3A5673" id="Key principper">Key principper i Double Diamond.</p>
+                    </h2>
+                    <br>
+                    En af de principper Double Diamond bruger, som nok er den mest vigtige, er Divagerende tænkning.
+                    <br>
+                    <br>
+                    Dette går ud på at opmundre til flere design ideer og potientielle problem-løsnings taktikker,
+                    hvilket også opmundre til meget flexibillitet og kreativitet under designprocessen.
+                    <br>
+                    <br>
+                    Dette er meget vigtigt, fordi det får designere til at "tænke ud af boksen" og for at udforske et bredt udvalg af mugligheder før man snævre sine ideer ind,
+                    for at man kan finde den bedste løsning til sin kunde/bruger.
+                    <br>
+                </div>
+            <br>
+            <br>
+                <h2><p id="fejlet design">To måder dit design kan slå fejl.</p></h2>
+                <p>
+                    I den første diamant udforkser og definere man roblemet, samt brugernes/kundernes behov.
+                    I den anden diamant udforsker man design ideer, udvikler vores idé  og løsninger til dit problem.
+                    <br>
+                    <br>
+                    <b></b>
+                    Der er dog to steder, hvor du som designer kan fejle:
+                    <br>
+                    - Der er ikke behov for din løsning
+                    <br>
+                    - Det er ikke bruger venligt for kunden/brugerne
+                    <br>
+                    <br>
+                    <br>
+                    Derfor skal man være obs. på at hele tiden tjekke sig ind på sin målgruppe, fo at få lavet den bedste løsning til dem.
+                    Både som du kan være stolt af, men også dine brugere/kunder. Det er derfor man springer i Double Diamond modellen.
+                    fordi hvis ikke, og man køre den i en rigid struktur, så biver designet ikke altid godt, enten fordi det ikke er brugervenligt,
+                    eller der simpelthen ikke er behov for dit rodukt.
+                    <br>
+                </p>
+            <br>
+            <br>
+            <br>
+            <img src="min%20Double%20diamond.PNG" alt="Double Diamond">
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <a class="one" href="DoubleDiamond-mereinfo.html" target="_self">Tilbage til toppen</a>
+            <br>
+            <br>
+            </bt>
+            <br></th>
+        <th></th>
+    </tr>
+    <tr>
+        <th></th>
+        <th></th>
+        <th></th>
+    </tr>
+</table>
+
+<footer>
+    <h1><i>Double Diamond - en guide til hvordan den fungere i praksis.</i></h1>
+    <ul class="navlinks">
+        <li><a href="index.html">Forside</a></li>
+        <li><a href="contact.html">kontakt</a></li>
+</footer>
+
+
+</body>
+</html>
